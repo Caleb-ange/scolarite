@@ -8,3 +8,4 @@ noms = {
 
 moyenne = sum(noms.values()) / len(noms.keys())
 print(f"moyenne de la classe {noms} est {moyenne}")
+
