@@ -1,14 +1,20 @@
-noms = ['Ange', 'Junior', 'Johan', 'Rebecca', 'Jeremie']
-notes = [10, 20, 8, 13, 16]
-
-association = dict(zip(noms, notes))
+noms = {
+    'Ange': 10,
+    'Junior': 20,
+    'Johan': 8,
+    'Rebecca': 13,
+    'Jeremie': 16,
+}
 
 moyenne = 0
 
-somme_notes = sum(notes)
-nombre_eleves = len(noms)
+print(f"la vue des cles {noms.values()}")
 
-print(f"somme des notes {somme_notes} et nombre total {association}")
+somme_notes = sum(noms.values())
+nombre_eleves = len(noms.keys())
+
+#print(f"somme des notes {somme_notes} et nombre total {noms}")
+#print(f'La note de Johan est de {noms["Rebecca"]}')
 
 moyenne = somme_notes / nombre_eleves
 
